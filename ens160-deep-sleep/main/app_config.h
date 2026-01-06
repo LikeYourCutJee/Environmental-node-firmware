@@ -1,0 +1,6 @@
+#pragma once
+
+// Unique device ID used in MQTT topics: devices/{deviceId}/...
+#define DEVICE_USERNAME "e00fce68d91f139d0c8b4c88"
+
+// ...optional future config moved here (WiFi/MQTT), keep minimal for now...
